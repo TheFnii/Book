@@ -331,7 +331,7 @@
       }
     ]
   },
-  "updated": "2026-12-01T01:56:35.878Z",
+  "updated": "2026-12-01T02:45:19.668Z",
   "pageRatio": 0.707,
   "pages": [
     {
@@ -341,76 +341,124 @@
       "title": ""
     },
     {
-      "src": "pages/f3b9d209b4b50dbc.jpg",
-      "w": 1414,
-      "h": 2000,
-      "title": ""
-    },
-    {
-      "src": "pages/e991ad2123a936b8.jpg",
-      "w": 1414,
-      "h": 2000,
-      "title": ""
-    },
-    {
       "src": "pages/562a6307449fc509.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel de la Nouvelle Lune"
     },
     {
       "src": "pages/72aa5e149141c42e.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel de la Nouvelle Lune"
     },
     {
       "src": "pages/773808f14596fab3.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel du Premier Quartier"
     },
     {
       "src": "pages/6bd953b581928a32.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel du Premier Quartier"
     },
     {
       "src": "pages/ff234cd30f1cb701.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel de la Pleine Lune"
     },
     {
       "src": "pages/43adad7727732bc8.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel de la Pleine Lune"
     },
     {
       "src": "pages/641f22024916b2e0.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel du Dernier Quartier"
     },
     {
       "src": "pages/cfb2283c439f73c5.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Rituel du Dernier Quartier "
+    },
+    {
+      "src": "pages/14b09a6de524f321.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Rituel de la Canelle"
+    },
+    {
+      "src": "pages/19d61f1669bf78e8.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Rituel de la Canelle"
     },
     {
       "src": "pages/560b2f3324e8158f.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Le Mauvais Œil "
     },
     {
       "src": "pages/490a2dabb28e90c8.webp",
       "w": 1414,
       "h": 2000,
-      "title": ""
+      "title": "Le Mauvais Oeil "
+    },
+    {
+      "src": "pages/f3b9d209b4b50dbc.jpg",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Trèfle à 4 feuilles"
+    },
+    {
+      "src": "pages/e991ad2123a936b8.jpg",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Trèfle à 4 feuilles"
+    },
+    {
+      "src": "pages/d0830c4e3e157a85.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Fer à cheval"
+    },
+    {
+      "src": "pages/5323b8f17020174c.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Fer à cheval"
+    },
+    {
+      "src": "pages/98dbba10275133d3.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "L'œil de Nazar"
+    },
+    {
+      "src": "pages/fd481de8ea3135ec.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "L'œil de Nazar"
+    },
+    {
+      "src": "pages/cc19ba0d456e6adf.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Chat noir"
+    },
+    {
+      "src": "pages/ce68aefda52e47ef.webp",
+      "w": 1414,
+      "h": 2000,
+      "title": "Le Chat noir"
     }
   ]
 }
