@@ -3,7 +3,7 @@
   "cover": {
     "line1": "Le Grimoire de",
     "line2": "Lilly",
-    "image": null
+    "image": "assets/3f14cb6b7180a2e3.webp"
   },
   "background": null,
   "oracle": {
@@ -331,7 +331,7 @@
       }
     ]
   },
-  "updated": "2026-12-01T01:42:09.535Z",
+  "updated": "2026-12-01T01:56:35.878Z",
   "pageRatio": 0.707,
   "pages": [
     {
